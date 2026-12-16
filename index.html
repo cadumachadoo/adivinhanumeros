@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhe o Número</title>
+    <script src="jogo.js"></script>
+    <link rel="stylesheet" href="estilojogo.css">
+</head>
+
+<body>
+    <h1>Jogo de Adivinhação Numérica!</h1>
+    <h2>Adivinhe um número de 1 a 100</h2>
+
+    <label for="palpite">Insira seu palpite:</label>
+    <input type="number" min="1" max="100" id="palpite"> 
+
+    <button id="botaoChutar" onclick="sorteio()">Chutar</button>
+
+    <p id="mensagem"></p>
+    <p id="tentativas"></p>
+ 
+</body>
+</html>
